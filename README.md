@@ -38,7 +38,7 @@ DSH 侧安装本插件、Unity 侧在项目里安装网桥包（`com.gamelovers.
 
 | 组件 | 要求 |
 |------|------|
-| DeepSeek Harness | DSH Desktop 或 DSH CLI（核心包 0.1.1-rc.2 及以上） |
+| DeepSeek Harness | DSH Desktop 或 DSH CLI（核心包 0.3.0-rc.1 及以上，v2.0 起） |
 | Unity | 2022.3 及以上（推荐 Unity 6） |
 | Node.js | 无需单独安装（使用 Harness 自带运行时） |
 

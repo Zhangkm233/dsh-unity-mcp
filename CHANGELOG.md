@@ -9,6 +9,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 （暂无计划项）
 
+## [2.0.0] - 2026-12-13
+
+### Changed
+
+- Require DSH 0.3.0-rc.1 or newer and declare it as `engines.dsh: "^0.3.0-rc.1"`.
+  DSH reads `engines.dsh` first and ignores DSH peer ranges once it is present, so
+  the bundle loads on the current release instead of being skipped with
+  `incompatible-version`.
+- Widen the `@deepseek-ai/dsh-mcp-client` and `@deepseek-ai/dsh-tools` peer ranges
+  to `^0.1.1-rc.2 || ^0.2.0-rc.2 || ^0.3.0-rc.1`. They document the supported hosts
+  for npm consumers; compatibility itself is decided by `engines.dsh`.
+
+### Notes
+
+- No runtime code changed: `@deepseek-ai/dsh-mcp-client`'s stdio config
+  (`transport/serverName/command/args/env/cwd/toolCallTimeoutMs/failOnStartupError/reconnect`),
+  the `mcp__<serverName>__<tool>` naming, `defineTool`'s author schema DSL
+  (per-property `required: true`), and `ctx.tools.register` are unchanged in 0.3.0-rc.1.
+  The upgrade guides from 0.2.0-rc.2 through 0.3.0-alpha.1 list no break in any surface
+  this plugin uses.
+
 ## [1.1.0] - 2026-09-03
 
 ### Added
